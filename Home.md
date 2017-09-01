@@ -4,7 +4,7 @@ En este proyecto se encuentra trabajando el grupo N°1 conformado por:
 
 * Tubaro Federico Ezequiel ([fedetubaro@hotmail.com](fedetubaro@hotmail.com))
 
-* Rodrigo Naranja ([-](-))
+* Rodrigo Naranja ([rodrigonaranja@gmail.com](rodrigonaranja@gmail.com))
 
 * Rodrigo Minaberrigaray ([rodrigo.minaberrigaray@gmail.com](rodrigo.minaberrigaray@gmail.com))
 
