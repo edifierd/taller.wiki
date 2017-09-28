@@ -3,7 +3,7 @@
 
 
 ###  Historias de usuario
-* [https://drive.google.com/file/d/0B7e5ukU8IzSDeVp4RHVLMnJmZzQ/view?usp=sharing](https://drive.google.com/file/d/0B7e5ukU8IzSDeVp4RHVLMnJmZzQ/view?usp=sharing)
+* [https://docs.google.com/document/d/16qrf_FbhJd2QSHsc2wnPxlMIzcTf1R-h5Kd-q-w1CZg/edit?usp=sharing](https://docs.google.com/document/d/16qrf_FbhJd2QSHsc2wnPxlMIzcTf1R-h5Kd-q-w1CZg/edit?usp=sharing)
 
 
 ###  Casos de uso
