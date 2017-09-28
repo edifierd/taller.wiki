@@ -1,5 +1,5 @@
 ###  Simbolos LEL
-* [https://drive.google.com/file/d/0B7e5ukU8IzSDcUdjMHpkU1V0WFU/view?usp=sharing](https://drive.google.com/file/d/0B7e5ukU8IzSDcUdjMHpkU1V0WFU/view?usp=sharing)
+* [https://docs.google.com/document/d/1eSNPQtCIC71UWXUK6IbA7V6GFxFfyJAFmWIGYOVCk6c/edit?usp=sharing](https://docs.google.com/document/d/1eSNPQtCIC71UWXUK6IbA7V6GFxFfyJAFmWIGYOVCk6c/edit?usp=sharing)
 
 
 ###  Historias de usuario
